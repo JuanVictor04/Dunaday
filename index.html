@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DunaDay</title>
+    <link rel="stylesheet" href="dunaday.css">
+    <style>
+        * {
+            height: 100%;
+        }
+        body {
+            background-image: linear-gradient(to right, #194F10, black, black, #823800);
+        }
+    </style>
+</head>
+<body>
+    <section class="inicio">
+        <h1>VOCÊ ESTÁ PREPARADO PARA OS MAIORES FILMES DE 2026?</h1>
+    </section>
+
+
+    <section class="filmes">
+
+    <div class="cartaz" data-filme="doomsday">
+        <img src="https://ingresso-a.akamaihd.net/b2b/production/uploads/articles-content/0fc79e05-8ded-4bc0-9206-9b5274a7c24f.jpg">
+    </div>
+
+    <div class="descricao">
+        <h2></h2>
+        <p></p>
+    </div>
+
+    <div class="cartaz" data-filme="duna">
+        <img src="https://ingresso-a.akamaihd.net/prd/img/movie/duna-parte-3/af380a98-344c-4238-a39c-af1e110dcd10.webp">
+    </div>
+
+</section>
+
+<div class="fundo-escuro"></div>
+
+    <section class="final">
+        <h2>Garanta já o seu ingresso no cinema mais próximo.</h2>
+        <p id="mapa-status">Procurando cinemas na sua cidade...</p>
+    <iframe id="mapa" title="Cinemas na sua cidade" hidden loading="lazy" allowfullscreen></iframe>
+    </section>
+
+    <script src="dunaday.js"></script>
+</body>
+</html>

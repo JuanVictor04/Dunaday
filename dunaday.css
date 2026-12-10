@@ -1,0 +1,108 @@
+.inicio {
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inicio h1 {
+    color: rgb(253, 253, 253);
+    font-size: 40px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.final {
+    color: rgb(253, 253, 253);
+    font-size: 40px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    height: auto;
+    padding: 40px 20px 80px;
+}
+
+.final p {
+    font-size: 18px;
+    margin: 20px 0 16px;
+}
+
+.final a {
+    color: white;
+}
+
+.final iframe {
+    width: 100%;
+    max-width: 1000px;
+    height: 450px;
+    border: 0;
+    border-radius: 12px;
+}
+
+/* Configuração geral */
+* {
+    box-sizing: border-box;
+}
+
+/* Organização dos cartazes e descrição */
+.filmes {
+    display: grid;
+    grid-template-columns: 500px 500px 500px;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 20px;
+}
+
+/* Cartazes */
+.cartaz {
+    position: relative;
+    transition: transform 0.4s ease;
+}
+
+.cartaz img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Aumenta o cartaz selecionado */
+.cartaz:hover {
+    transform: scale(1.04);
+    z-index: 11;
+}
+
+/* Descrição central */
+.descricao {
+    text-align: center;
+    color: white;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    position: relative;
+}
+
+.descricao.ativa {
+    opacity: 1;
+    z-index: 11;
+}
+
+/* Camada que escurece o site */
+.fundo-escuro {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease;
+    z-index: 10;
+}
+
+/* Ativação do fundo escuro */
+body.filme-em-foco .fundo-escuro {
+    opacity: 1;
+}
+.descricao h2 {
+    white-space: pre-line;
+    color: rgb(253, 253, 253);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
